@@ -41,6 +41,6 @@
     "swiper": "^14.4.0"
   },
   "overrides": {
-    "minimatch": "^11.0.0"
+    "minimatch": "^11.0.1"
   }
 }
