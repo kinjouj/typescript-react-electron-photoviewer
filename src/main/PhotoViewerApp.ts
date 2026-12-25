@@ -21,7 +21,7 @@ export default class PhotoViewerApp {
       resizable: false,
       hasShadow: false,
       webPreferences: {
-        preload: path.resolve(__dirname, 'preload.js'),
+        preload: path.resolve(import.meta.dirname, 'preload.cjs'),
         contextIsolation: true,
         nodeIntegration: false,
         backgroundThrottling: false,
@@ -54,7 +54,7 @@ export default class PhotoViewerApp {
       */
     });
 
-    void win.loadFile(path.resolve(__dirname, 'index.html'));
+    void win.loadFile(path.resolve(import.meta.dirname, 'index.html'));
   }
 
   public static getSelectedPath(): string {
