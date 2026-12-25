@@ -42,8 +42,8 @@
     "swiper": "^14.5.0"
   },
   "overrides": {
-    "glob": ">=14.0.6",
     "minimatch": "^11.0.1",
+    "semver": ">=7.8.6",
     "tar": ">=8.0.2",
     "@electron-internal/extract-zip": "1.0.8"
   }
